@@ -48,8 +48,8 @@ export const nav = [
 /* ─────────────────────────── 1. Hero ─────────────────────────── */
 export const hero = {
   audience: "For parents of children aged 11–17",
-    headline: "Struggling With Your Teen’s Screen Addiction, Lack of Focus &",
-  highlight: "Mood Swings?",
+    headline: "Struggling With Your Teen’s Screen Addiction, Lack of",
+  highlight: "Focus & Mood Swings?",
   sub: "Help Them Become Confident, Focused & Emotionally Strong in 3 Personalised Sessions!",
   intro: {
     before: "Introducing ",
