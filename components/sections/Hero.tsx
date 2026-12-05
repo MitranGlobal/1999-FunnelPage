@@ -18,7 +18,7 @@ export default function Hero() {
           <h1 id="hero-title" className="mt-6 font-display text-display-xl text-ivory">
             {hero.headline} <span className="text-gold">{hero.highlight}</span>
           </h1>
-          <p className="mx-auto mt-5 max-w-2xl text-body-lg font-semibold text-ivory">{hero.sub}</p>
+          <p className="mx-auto mt-6 max-w-3xl text-xl font-bold leading-snug text-ivory sm:text-2xl">{hero.sub}</p>
           <p className="mx-auto mt-3 max-w-2xl text-body text-ivory/75">
             {hero.intro.before}
             <strong className="font-semibold text-gold">{hero.intro.name}</strong>
