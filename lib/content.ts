@@ -21,7 +21,7 @@ export const site = {
    * the video play without a popup.
    */
   leadGate: true,
-  price: 1499,
+  price: 1999,
   /** The line shown under every button on the page. */
   ctaNote: { text: "One time Payment : INR 1499/-", highlight: "Limited Offer" },
   was: 4999,
