@@ -21,9 +21,9 @@ export const site = {
    * the video play without a popup.
    */
   leadGate: true,
-  price: 1999,
+  price: 1499,
   /** The line shown under every button on the page. */
-  ctaNote: { text: "One time Payment : INR 1999/-", highlight: "Limited Offer" },
+  ctaNote: { text: "One time Payment : INR 1499/-", highlight: "Limited Offer" },
   was: 4999,
   /** The VSL, taken from the Positivity Hub site. */
   vsl: {
@@ -48,9 +48,9 @@ export const nav = [
 /* ─────────────────────────── 1. Hero ─────────────────────────── */
 export const hero = {
   audience: "For parents of children aged 11–17",
-  headline: "Is Your Teenager Always on Their Phone, Struggling to Focus on Studies or Getting",
-  highlight: "Stressed About Exams?",
-  sub: "Help Them Build Focus, Manage Exam Pressure and Navigate Teenage Life With Confidence.",
+    headline: "Struggling With Your Teen’s Screen Addiction, Lack of Focus &",
+  highlight: "Mood Swings?",
+  sub: "Help Them Become Confident, Focused & Emotionally Strong in 3 Personalised Sessions!",
   intro: {
     before: "Introducing ",
     name: "MiTran Global’s Positivity Hub",
